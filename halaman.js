@@ -108,3 +108,12 @@ if ($('angkaA')) {
   $('angkaB').addEventListener('input', update);
   update();
 }
+
+// Dua tema papan Notes.
+{
+  const papan = $('papanNotes');
+  for (const b of papan.querySelectorAll('.tema button')) b.addEventListener('click', () => {
+    papan.dataset.tema = b.dataset.tema;
+    for (const x of papan.querySelectorAll('.tema button')) x.setAttribute('aria-pressed', String(x === b));
+  });
+}
