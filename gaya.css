@@ -181,7 +181,7 @@ input[type=range] { width: 100%; height: 32px; margin: 0 0 8px; accent-color: va
 .b-kanban .kartu { right: 5%; top: 33%; width: 37%; box-shadow: 0 14px 44px #061a3859; }
 .b-gantt .panggung { background: var(--kuning); }
 .b-map .panggung { background: var(--pink); }
-.panggung .peta { left: 7%; top: 50%; width: 86%; transform: translateY(-50%); border-radius: 0; }
+.panggung .peta { left: 7%; top: 50%; width: 86%; max-height: 88%; object-fit: contain; transform: translateY(-50%); border-radius: 0; }
 .b-notes .panggung { background: var(--hijau); }
 .panggung .gabus { left: 6%; top: 8%; width: 116%; border-radius: .85% / 1.5%; transition: opacity .25s; }
 #papanNotes[data-tema=gabus] [data-t=biru], #papanNotes[data-tema=biru] [data-t=gabus] { opacity: 0; }
